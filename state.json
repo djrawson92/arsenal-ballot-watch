@@ -88,6 +88,23 @@
       "link": "https://www.eticketing.co.uk/arsenal/",
       "phase": "closed"
     },
+    "11450": {
+      "firstSeen": "2026-11-30",
+      "sent": [
+        "announced"
+      ],
+      "id": "11450",
+      "title": "Arsenal v Liverpool",
+      "home": true,
+      "opponentCode": "LIV",
+      "competition": "Premier League",
+      "kickoff": "2027-02-06T15:00",
+      "status": "notAvailable",
+      "opens": "2026-12-11T12:00",
+      "closes": "2026-12-14T12:00",
+      "link": "https://www.eticketing.co.uk/arsenal/",
+      "phase": "upcoming"
+    },
     "11452": {
       "firstSeen": "2026-10-25",
       "sent": [
