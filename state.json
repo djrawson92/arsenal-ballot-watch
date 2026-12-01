@@ -123,21 +123,6 @@
       "opponentCode": "MUN",
       "competition": "Premier League"
     },
-    "11589": {
-      "firstSeen": "2026-10-25",
-      "sent": [],
-      "id": "11589",
-      "title": "Arsenal v Borussia Dortmund",
-      "kickoff": "2026-11-24T20:00",
-      "status": "closed",
-      "opens": "2026-09-25T11:00",
-      "closes": "2026-09-28T11:00",
-      "link": "https://www.eticketing.co.uk/arsenal/",
-      "phase": "closed",
-      "home": true,
-      "opponentCode": "BVB",
-      "competition": "UEFA Champions League"
-    },
     "11590": {
       "firstSeen": "2026-10-25",
       "sent": [],
