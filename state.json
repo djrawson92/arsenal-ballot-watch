@@ -141,7 +141,8 @@
     "11592": {
       "firstSeen": "2026-11-23",
       "sent": [
-        "announced"
+        "announced",
+        "open"
       ],
       "id": "11592",
       "title": "Arsenal v Sabah",
@@ -153,7 +154,7 @@
       "opens": "2026-12-04T12:00",
       "closes": "2026-12-07T12:00",
       "link": "https://www.eticketing.co.uk/arsenal/",
-      "phase": "upcoming"
+      "phase": "open"
     }
   },
   "seeded": true,
