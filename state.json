@@ -1,21 +1,6 @@
 {
   "failStreak": 0,
   "ballots": {
-    "11426": {
-      "firstSeen": "2026-10-25",
-      "sent": [],
-      "id": "11426",
-      "title": "Arsenal v Manchester City",
-      "kickoff": "2026-11-29T16:30",
-      "status": "closed",
-      "opens": "2026-10-02T11:00",
-      "closes": "2026-10-05T11:00",
-      "link": "https://www.eticketing.co.uk/arsenal",
-      "phase": "closed",
-      "home": true,
-      "opponentCode": "MCI",
-      "competition": "Premier League"
-    },
     "11429": {
       "firstSeen": "2026-10-25",
       "sent": [],
