@@ -77,6 +77,23 @@
       "link": "https://www.eticketing.co.uk/arsenal/",
       "phase": "closed"
     },
+    "11451": {
+      "firstSeen": "2026-12-29",
+      "sent": [
+        "announced"
+      ],
+      "id": "11451",
+      "title": "Arsenal v Fulham",
+      "home": true,
+      "opponentCode": "FUL",
+      "competition": "Premier League",
+      "kickoff": "2027-02-20T12:30",
+      "status": "notAvailable",
+      "opens": "2027-01-08T12:00",
+      "closes": "2027-01-11T12:00",
+      "link": "https://www.eticketing.co.uk/arsenal/",
+      "phase": "upcoming"
+    },
     "11592": {
       "firstSeen": "2026-11-23",
       "sent": [
